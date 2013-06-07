@@ -11,5 +11,4 @@
 
 И чутка особняком висит контроллер about - в нем краткая информация о системе, желательно не тереть её при использовании ZFCore :)
 
-[[images/zfcore-dashboard.jpg]]
-
+![ZFCore Dashboard](http://wiki.zfcore.googlecode.com/hg/images/zfcore-dashboard.png)

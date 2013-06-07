@@ -47,15 +47,15 @@
 Документация
 ============
 
-[Installation](Installation) - Установка систем 
+[Installation](wiki/Installation) - Установка систем 
 
-[Application](Application) - Настройка application.yaml
+[Application](wiki/Application) - Настройка application.yaml
 
-[Modules](Modules) - Поддерживаемые модули
+[Modules](wiki/Modules) - Поддерживаемые модули
 
-[Development](Development) - Процесс разработки
+[Development](wiki/Development) - Процесс разработки
 
-[Library](Library) - Ядро ZFCore
+[Library](wiki/Library) - Ядро ZFCore
 
 
 [1]: http://tinyurl.com/d88ad82
