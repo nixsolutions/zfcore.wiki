@@ -1,4 +1,3 @@
-## Модуль Install
 ### Introduction
 
 Модуль для установки ZFCore при помощи web-инсталятора.

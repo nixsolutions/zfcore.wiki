@@ -1,5 +1,3 @@
-## Модуль Options
-
 Данный модуль необходима для хранения различных конфигурационных данных в БД с возможностью изменению администратором:
 
 ![ZFCore Options](http://wiki.zfcore.googlecode.com/hg/images/zfcore-options-create.png)
