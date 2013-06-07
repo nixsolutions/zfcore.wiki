@@ -3,6 +3,7 @@
 Враппер для "быстрого" подключения стилей в соответствии с текущим module/controller/action
 
 ```php
+<?php
 // view script
 
 // "modules/{$module}/css/style.css"
@@ -13,6 +14,7 @@ $this->stylesheet()->controller();
 
 // "modules/{$module}/css/{$controller}/{$action}.css"
 $this->stylesheet()->action();
+?>
 ```
 
 ### Javascript
@@ -20,6 +22,7 @@ $this->stylesheet()->action();
 Враппер для "быстрого" подключения скриптов в соответствии с текущим module/controller/action
 
 ```php
+<?php
 // view script
 
 // "modules/{$module}/scripts/script.js"
@@ -30,6 +33,7 @@ $this->javascript()->controller();
 
 // "modules/{$module}/scripts/{$controller}/{$action}.js"
 $this->javascript()->action();
+?>
 ```
 
 ### Минификация скриптов

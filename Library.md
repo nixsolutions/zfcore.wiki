@@ -1,6 +1,6 @@
 * [Core_Debug](Core_Debug)
 * [Core_Dump](Core_Dump)
-* [Core_Form_Multilanguage](Core_Form_Multilanguage)
+* [Core_Form_Multipage](Core_Form_Multipage)
 * [Core_Controller_Action_Scaffold](Core_Controller_Action_Scaffold)
 * [Core_Mailer](Core_Mailer)
 * [Core_Migration](Core_Migration)

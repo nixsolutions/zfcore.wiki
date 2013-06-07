@@ -78,6 +78,7 @@ resources:
 Приведу пример использования с комментариями:
 
 ```php
+<?php
 // получаем шаблон из хранилища по уникальному идентификатору
 $template = Core_Mailer::getTemplate('registration');
 
@@ -91,4 +92,5 @@ $template->assign('host', $_SERVER['HTTP_HOST']);
 
 // отправляем сообщение
 Core_Mailer::send($template);
+?>
 ```

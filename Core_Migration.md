@@ -39,6 +39,7 @@ project
 * менеджер миграций готов к использованию.
 
 ```php
+<?php
 abstract class Core_Migration_Abstract 
 {
     /**
@@ -52,6 +53,7 @@ abstract class Core_Migration_Abstract
      */
     abstract public function down();
 }
+?>
 ```
 
 ### Требования

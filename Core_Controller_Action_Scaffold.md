@@ -3,6 +3,7 @@
 В модели должны быть описаны следующие методы (если используете Core_Model_Table?, то они уже будут в вашей моделе):
 
 ```php
+<?php
 /**
  * create
  *
@@ -55,6 +56,7 @@ public function deleteById($id);
 Приведу пример реализации Page контроллера:
 
 ```php
+<?php
 // мы должны наследовать абстрактный класс Core_Controller_Action_Scaffold 
 class Admin_PagesController extends Core_Controller_Action_Scaffold
 {
@@ -127,6 +129,7 @@ Scaffold имеет два встроенных шаблона:
 Если вы не собираетесь их использовать переопределите соответствующие методы в контроллере:
 
 ```php
+<?php
 public function createAction() 
 {
     parent::createAction();
