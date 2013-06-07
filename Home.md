@@ -49,7 +49,7 @@
 
 [Installation](wiki/Installation) - Установка систем 
 
-[Application](wiki/Application) - Настройка application.yaml
+[Application](wiki/Configuration) - Настройка application.yaml
 
 [Modules](wiki/Modules) - Поддерживаемые модули
 
