@@ -12,6 +12,4 @@ chmod a+x ./install.sh
 ./install.sh
 ```
 
-* Запустить [web-инсталлер][1]
-
-[1]: https://github.com/NIXSolutionsLtd/zfcore/wiki/Module_Install
+* Запустить [web-инсталлер](Module_Install)

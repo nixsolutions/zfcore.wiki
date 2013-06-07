@@ -47,11 +47,16 @@
 Документация
 ============
 
-[Installation][3] - Установка системы
+[Installation](Installation) - Установка систем 
 
-[Application][4] - Настройка application.yaml
+[Application](Application) - Настройка application.yaml
+
+[Modules](Modules) - Поддерживаемые модули
+
+[Development](Development) - Процесс разработки
+
+[Library](Library) - Ядро ZFCore
+
 
 [1]: http://tinyurl.com/d88ad82
 [2]: http://zfcore.head.rhino.nixsolutions.com/
-[3]: https://github.com/NIXSolutionsLtd/zfcore/wiki/Installation
-[4]: https://github.com/NIXSolutionsLtd/zfcore/wiki/Application
