@@ -51,8 +51,6 @@
 
 [Application][4] - Настройка application.yaml
 
-
-
 [1]: http://tinyurl.com/d88ad82
 [2]: http://zfcore.head.rhino.nixsolutions.com/
 [3]: https://github.com/NIXSolutionsLtd/zfcore/wiki/Installation
