@@ -1,5 +1,3 @@
-## Модули
-
 * [Admin](Module_Admin)
 * [Blog](Module_Blog)
 * [Categories](Module_Categories)

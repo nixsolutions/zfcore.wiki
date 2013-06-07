@@ -33,6 +33,7 @@ $this->headScript()->prependFile($this->baseUrl('scripts/tiny_mce/tiny_mce.js'))
 ```
 
 Как хелпер вьюхи:
+
 ```php
 echo $this->formTinyMCE('сomment', 'ula la', array(
     'label' => 'Your comment:',
@@ -47,6 +48,7 @@ echo $this->formTinyMCE('сomment', 'ula la', array(
 ```
 
 Как элемент формы:
+
 ```php
 $comment = new Core_Form_Element_TinyMCE('comment', array(
     'label' => 'Your comment:',
@@ -63,6 +65,7 @@ $this->addElement($comment);
 ```
 
 Принцип работы:
+
 ```php
 'tinyMCE' => array(
     'mode' => "textareas",
@@ -71,6 +74,7 @@ $this->addElement($comment);
 ```
 
 Результатом будет:
+
 ```html
 <script type="text/javascript">
     tinyMCE.init({
@@ -81,6 +85,7 @@ $this->addElement($comment);
 ```
 
 Для более крутых извращений:
+
 ```php
 'tinyMCE' => array(
     'mode' => "textareas",
