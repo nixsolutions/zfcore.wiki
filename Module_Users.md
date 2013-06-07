@@ -58,6 +58,7 @@
 ![ZFCore Forgot Password](http://wiki.zfcore.googlecode.com/hg/images/forgot_password1.JPG)
 
 Форма ввода нового пароля:
+
 ![ZFCore New Password](http://wiki.zfcore.googlecode.com/hg/images/forgot_password2.JPG)
 
 ### Администратор
