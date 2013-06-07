@@ -53,8 +53,6 @@
 
 [Modules](wiki/Modules) - Поддерживаемые модули
 
-[Development](wiki/Development) - Процесс разработки
-
 [Library](wiki/Library) - Ядро ZFCore
 
 
