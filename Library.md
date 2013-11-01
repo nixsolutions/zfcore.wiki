@@ -2,6 +2,7 @@
 * [Core_Dump](Core_Dump)
 * [Core_Form_Multipage](Core_Form_Multipage)
 * [Core_Controller_Action_Scaffold](Core_Controller_Action_Scaffold)
+* [Core_Controller_Action_Cli](Core_Controller_Action_Cli)
 * [Core_Mailer](Core_Mailer)
 * [Core_Migration](Core_Migration)
 * [Core_Model](Core_Model)
