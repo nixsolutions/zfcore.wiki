@@ -86,7 +86,7 @@ $template = Core_Mailer::getTemplate('registration');
 $template->toEmail = $email;
 $template->toName  = $login;
 
-// назначаем переменные - бдут проведены замены для %host% и %hash% во всех полях
+// назначаем переменные - будут проведены замены для %host% и %hash% во всех полях
 $template->assign('hash', $hashCode);
 $template->assign('host', $_SERVER['HTTP_HOST']);
 
